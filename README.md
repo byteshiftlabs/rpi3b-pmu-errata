@@ -1,10 +1,6 @@
 # rpi3b-pmu-errata
 
-Reproducing and quantifying Arm Cortex-A53 erratum 855827 (the PMU's
-`INST_RETIRED` event over-counting) bare metal on a Raspberry Pi 3B+ — no
-Linux, no RTOS, just a minimal boot stub and direct PMU register access,
-so the instruction count executed is fully known in advance and can be
-checked against the hardware counter's reported value.
+A project to reproduce and measure Arm Cortex-A53 erratum 855827 (the PMU's `INST_RETIRED` event over-counting) on a bare-metal Raspberry Pi 3B+, by running a known number of instructions and comparing it with the hardware counter.
 
 ## Status
 
